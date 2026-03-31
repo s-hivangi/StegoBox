@@ -2,7 +2,7 @@ from cryptography.fernet import Fernet
 from PIL import Image
 
 # use SAME key always
-key = b'ECVUH3WVZAZVlcaJi4145SwGF2pFHrW1vMXmdB8mtW8='
+key = b''
 cipher = Fernet(key)
 
 
